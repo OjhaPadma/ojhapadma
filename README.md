@@ -1,13 +1,13 @@
 # Hi there 👋, I'm Padma Ojha  
 
 💻 **Senior Software Engineer | Flutter Specialist | Fullstack Explorer**  
-📱 7+ years of experience in mobile & cross-platform development  
+📱 7 years of experience in mobile & cross-platform development  
 
 ---
 
 ## 🚀 About Me
-- 🌟 4+ years of specialization in **Flutter** (Android, iOS, Web, Windows)
-- 🏗️ Skilled in **clean architecture**, state management (Riverpod, BLoC, Provider, GetX)
+- 🌟 5 years of specialization in **Flutter** (Android, iOS)
+- 🏗️ Skilled in **clean architecture**, state management (GetX, Riverpod, BLoC)
 - 🔗 Strong in REST APIs, Firebase, third-party SDK integrations
 - 🚀 Exploring **backend/fullstack** to expand expertise
 - 🧑‍🤝‍🧑 Passionate about mentoring & modern mobile app practices  
@@ -31,9 +31,9 @@
 ---
 
 ## 🌐 Connect with Me
-- 📧 Email: your.email@example.com  
-- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)  
-- 🐙 [GitHub](https://github.com/yourusername)  
-- 🌐 [Portfolio Website](https://yourusername.github.io) *(optional)*  
+- 📧 Email: padmaojha1110@gmail.com  
+- 💼 [LinkedIn](https://linkedin.com/in/padma-ojha)  
+- 🐙 [GitHub](https://github.com/OjhaPadma)  
+- 🌐 [Portfolio Website](in-making)  
 
 ⭐️ From [yourusername](https://github.com/yourusername)
