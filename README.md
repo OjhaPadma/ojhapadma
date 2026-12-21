@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Padma Ojha
+# Padma Ojha
 
 💻 **Senior Flutter Developer | Android Developer | Fullstack Explorer**
 📱 7 years in mobile & cross-platform development, 5 of them specialising in Flutter
