@@ -1,6 +1,6 @@
 # Padma Ojha
 
-💻 **Senior Flutter Developer | Android Developer | Fullstack Explorer**
+💻 **Senior Flutter Developer | Android Developer | Fullstack Explorer | Building AI powered Apps**
 📱 7 years in mobile & cross-platform development, 5 of them specialising in Flutter
 
 ---
