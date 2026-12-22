@@ -26,6 +26,7 @@
 ## 📂 Featured Projects
 | Project | What it is | Tech |
 |---------|------------|------|
+| [☕ CoffeeWeb](https://github.com/OjhaPadma/coffeeweb-case-study) | Coffee-industry app I built at CoffeeWeb Technologies: live market prices, news, community, subscriptions. 100K+ downloads ([Play](https://play.google.com/store/apps/details?id=com.coffeeweb.app) · [App Store](https://apps.apple.com/in/app/coffeeweb/id1618878403)) | Flutter, GetX, WebSockets, Supabase, Firebase |
 | [💰 family_expense](https://github.com/OjhaPadma/family_expense) | Shared family expense, income & budget tracker with reports | Flutter, Riverpod, Supabase |
 | [🛒 ecommerce_app](https://github.com/OjhaPadma/ecommerce_app) | Cross-platform shopping app: catalogue, cart, checkout, orders | Flutter, BLoC, Firebase |
 | [💇 salon_book](https://github.com/OjhaPadma/salon_book) | Salon appointment booking with availability engine | Flutter, BLoC, local notifications |
