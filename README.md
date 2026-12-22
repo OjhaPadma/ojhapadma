@@ -29,6 +29,7 @@
 | [💰 family_expense](https://github.com/OjhaPadma/family_expense) | Shared family expense, income & budget tracker with reports | Flutter, Riverpod, Supabase |
 | [🛒 ecommerce_app](https://github.com/OjhaPadma/ecommerce_app) | Cross-platform shopping app: catalogue, cart, checkout, orders | Flutter, BLoC, Firebase |
 | [💇 salon_book](https://github.com/OjhaPadma/salon_book) | Salon appointment booking with availability engine | Flutter, BLoC, local notifications |
+| [🤖 DailyTaskAI](https://github.com/OjhaPadma/DailyTaskAI) | AI-assisted goal and task planner (in progress) | Flutter, Riverpod, Supabase |
 | [🌐 Portfolio](https://padmaojha-portfolio.vercel.app) | My portfolio website ([source](https://github.com/OjhaPadma/padmaojha_portfolio)) | Flutter Web, Vercel |
 
 ---
