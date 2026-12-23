@@ -18,8 +18,8 @@
 - **Languages:** Dart, Kotlin, Swift, Java, JavaScript, Python (basic)
 - **Mobile:** Flutter, Android SDK, iOS SDK
 - **State Management:** Riverpod, BLoC, Provider, GetX
-- **Backend/DB:** Supabase, Firebase, REST APIs, Hive, ObjectBox, SQLite
-- **Tools:** GitHub Actions, GitLab, Postman, Docker, Android Studio, VS Code
+- **Backend/DB:** Supabase, Firebase, REST APIs, ObjectBox, SQLite
+- **Tools:** GitHub Actions, Postman, Android Studio
 
 ---
 
